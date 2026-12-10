@@ -381,6 +381,10 @@
         "1.27.0.20": [
             "http://assets1.xboxlive.com/9/cfa29851-e28a-47d2-a208-8faeee7bf583/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.27.20.0.8b4108bb-d509-4581-bc76-dc5b348af82a/Microsoft.MinecraftWindowsBeta_1.27.20.0_x64__8wekyb3d8bbwe.msixvc",
             "http://assets2.xboxlive.com/9/cfa29851-e28a-47d2-a208-8faeee7bf583/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.27.20.0.8b4108bb-d509-4581-bc76-dc5b348af82a/Microsoft.MinecraftWindowsBeta_1.27.20.0_x64__8wekyb3d8bbwe.msixvc"
+        ],
+        "1.27.0.22": [
+            "http://assets1.xboxlive.com/1/988520b2-e28f-42d3-97b6-02c74c996360/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.27.22.0.986962b3-f1fd-430e-afd6-048d8953c6ed/Microsoft.MinecraftWindowsBeta_1.27.22.0_x64__8wekyb3d8bbwe.msixvc",
+            "http://assets2.xboxlive.com/1/988520b2-e28f-42d3-97b6-02c74c996360/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.27.22.0.986962b3-f1fd-430e-afd6-048d8953c6ed/Microsoft.MinecraftWindowsBeta_1.27.22.0_x64__8wekyb3d8bbwe.msixvc"
         ]
     }
 }
